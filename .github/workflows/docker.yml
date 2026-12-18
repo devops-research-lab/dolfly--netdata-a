@@ -231,7 +231,7 @@ jobs:
     - name: Setup Buildx
       id: prepare
       if: needs.file-check.outputs.run == 'true'
-      uses: docker/setup-buildx-action@v3
+      uses: docker/setup-buildx-action@v4
     - name: Build Image
       id: build
       if: needs.file-check.outputs.run == 'true'
@@ -346,7 +346,7 @@ jobs:
       uses: docker/setup-qemu-action@v3
     - name: Setup Buildx
       id: prepare
-      uses: docker/setup-buildx-action@v3
+      uses: docker/setup-buildx-action@v4
     - name: Registry Login
       id: login
       if: github.repository == 'netdata/netdata'
@@ -438,7 +438,7 @@ jobs:
         merge-multiple: true
     - name: Setup Buildx
       id: prepare
-      uses: docker/setup-buildx-action@v3
+      uses: docker/setup-buildx-action@v4
     - name: Registry Login
       id: login
       if: github.repository == 'netdata/netdata'
@@ -513,7 +513,7 @@ jobs:
       uses: docker/setup-qemu-action@v3
     - name: Setup Buildx
       id: prepare
-      uses: docker/setup-buildx-action@v3
+      uses: docker/setup-buildx-action@v4
     - name: Registry Login
       id: login
       if: github.repository == 'netdata/netdata'
@@ -606,7 +606,7 @@ jobs:
         merge-multiple: true
     - name: Setup Buildx
       id: prepare
-      uses: docker/setup-buildx-action@v3
+      uses: docker/setup-buildx-action@v4
     - name: Registry Login
       id: login
       if: github.repository == 'netdata/netdata'
@@ -682,7 +682,7 @@ jobs:
       uses: docker/setup-qemu-action@v3
     - name: Setup Buildx
       id: prepare
-      uses: docker/setup-buildx-action@v3
+      uses: docker/setup-buildx-action@v4
     - name: Registry Login
       id: login
       if: github.repository == 'netdata/netdata'
@@ -775,7 +775,7 @@ jobs:
         merge-multiple: true
     - name: Setup Buildx
       id: prepare
-      uses: docker/setup-buildx-action@v3
+      uses: docker/setup-buildx-action@v4
     - name: Registry Login
       id: login
       if: github.repository == 'netdata/netdata'
